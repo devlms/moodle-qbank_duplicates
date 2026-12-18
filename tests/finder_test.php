@@ -28,6 +28,15 @@ use qbank_duplicates\local\finder;
  */
 final class finder_test extends \advanced_testcase {
     /**
+     * Moodle 4.5 loads the question library only where a page asks for it, and the question generator needs it.
+     */
+    public static function setUpBeforeClass(): void {
+        global $CFG;
+        require_once($CFG->libdir . '/questionlib.php');
+        parent::setUpBeforeClass();
+    }
+
+    /**
      * Make a question with this text.
      *
      * @param \core_question_generator $qgen
