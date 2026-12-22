@@ -18,6 +18,7 @@ namespace qbank_duplicates;
 
 use qbank_duplicates\local\finder;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\qbank_duplicates\local\finder::class)]
 /**
  * Tests for finding duplicate questions in a category.
  *
